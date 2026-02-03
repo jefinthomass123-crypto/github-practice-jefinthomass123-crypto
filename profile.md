@@ -32,3 +32,17 @@ I enjoy learning about crypto and new technologies.
 
 
 
+\## Skills
+
+\- Beginner in Git \& GitHub
+
+\- Interested in backend development
+
+
+
+\## Goals
+
+\- Become confident in team collaboration using GitHub
+
+
+
